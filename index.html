@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <title>For My Favourite Person ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="brand" href="#home">✦ a little universe</a>
+    <a href="#rewind">A rewind of us ↓</a>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">A little something made just for you</p>
+      <h1>Happy Birthday,<br><span>My Favourite Person</span></h1>
+      <p class="intro">Today deserves a little extra magic. So, here's a tiny world made to celebrate you.</p>
+      <a class="primary-btn" href="#echoes">Begin the surprise <span>✧</span></a>
+      <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+   <div class="music-player">
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./assets/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" onclick="toggleMusic()">
+        🎵 Play Our Song
+    </button>
+</div>
+ </section>
+
+    <section class="section letter-section" id="echoes">
+      <p class="eyebrow">A note from the heart</p>
+      <h2>Echoes of the <em>Soul</em></h2>
+      <p class="section-lead">Some words deserve their own little moment.</p>
+      <button class="envelope" id="openLetter" aria-expanded="false" aria-controls="letter">
+        <span class="envelope-icon">✉</span>
+        <span>Open your letter</span>
+        <small>tap to unfold</small>
+      </button>
+      <article class="letter hidden" id="letter">
+        <p class="letter-date">A little note, just for you</p>
+        <h3>To my favourite person,</h3>
+        <p>Hey! Happy Birthday,I dont know how the time passed by,just a few years ago we were strangers but in just two years you beacame the person i cherished the most and in those 2 years i saw you in so many ways like , a responsible adult , a cute little irresponsible girl ,a cluless child , a scary lady , a fighter ,and small crybaby which made me fall for even more. Remember when we used to meet everytime we get a chance ,yrrr thoose days but abb nhi mill pate issliye tumhe yaad krta hu ye sab yaad aata hai and i kinda wanna be by your side again but dont worry. I Promise That I Will Make it True Someday.</p>
+        <p>Thank you for being you.Aur ha ek chiz hamesha yaad rakhna I am always there for you.</p>
+        <p class="signoff">With lots of good wishes, <br><strong>[Your name]</strong></p>
+      </article>
+    </section>
+
+    <section class="section rewind-section" id="rewind">
+      <p class="eyebrow">✦ Our little timeline ✦</p>
+      <h2>A Rewind of <em>Us</em></h2>
+      <p class="section-lead">A thousand little moments, one beautiful story.</p>
+
+      <div class="rewind-main-card">
+        <span class="rewind-heart" aria-hidden="true">♡</span>
+        <p class="rewind-label">OUR TIME TOGETHER</p>
+        <strong class="rewind-days" id="togetherDays">—</strong>
+        <h3>Days and counting...</h3>
+        <p class="rewind-date">Since 03 · 03 · 2025</p>
+      </div>
+
+      <div class="rewind-stats">
+        <div class="rewind-stat">
+          <span class="rewind-icon" aria-hidden="true">✧</span>
+          <strong>108</strong>
+          <span>Dates</span>
+        </div>
+        <div class="rewind-stat">
+          <span class="rewind-icon" aria-hidden="true">♡</span>
+          <strong>∞</strong>
+          <span>Love score</span>
+        </div>
+        <div class="rewind-stat">
+          <span class="rewind-icon" aria-hidden="true">☁</span>
+          <strong>none</strong>
+          <span>Fight days</span>
+        </div>
+      </div>
+      <p class="rewind-ending">Still choosing us. ♡</p>
+      <p class="rewind-note">Through every laugh, every argument, and every little moment.</p>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <p class="eyebrow">Little moments, big meaning</p>
+      <h2>Our Little <em>Universe</em></h2>
+      <p class="section-lead">A few memories worth keeping close. Replace these placeholders with your own photos.</p>
+      <div class="memory-grid">
+        <figure class="memory-card"><img src="assets/memory-1.jpg" alt="A favourite memory" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 01</span><figcaption>That moment ✨</figcaption></figure>
+        <figure class="memory-card"><img src="assets/memory-2.jpg" alt="A favourite memory" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 02</span><figcaption>A day to remember</figcaption></figure>
+        <figure class="memory-card"><img src="assets/memory-3.jpg" alt="A favourite memory" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 03</span><figcaption>One of my favourites</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section question-section" id="question">
+      <p class="eyebrow">A tiny bit of fun</p>
+      <h2>A Little <em>Question</em></h2>
+      <div class="quiz-card">
+        <p class="quiz-count">A QUESTION FOR YOU</p>
+        <h3>what would you want most today ?</h3>
+        <div class="answers">
+          <button class="answer">A surprise from your friends🍰</button>
+          <button class="answer">Me by your side 🎁</button>
+          <button class="answer">Unlimited Momos 🤗</button>
+        </div>
+        <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section final-section" id="final">
+      <p class="eyebrow">Before you go…</p>
+      <h2>One Last <em>Thing</em></h2>
+      <div class="final-card">
+        <div class="sparkle">✦</div>
+        <p>May this year be full of reasons to smile, moments that feel like magic, and dreams that find their way to you.</p>
+        <p class="final-highlight">You deserve a wonderful year ahead. 💜</p>
+      </div>
+    </section>
+
+    <section class="section countdown-section" id="magical-day">
+      <p class="eyebrow">A date worth celebrating</p>
+      <h2>Your <em>Magical Day</em></h2>
+      <p class="section-lead" id="birthdayDateLabel">A special day is on its way…</p>
+      <div class="countdown" aria-label="Birthday countdown">
+        <div><strong id="days">--</strong><span>Days</span></div>
+        <div><strong id="hours">--</strong><span>Hours</span></div>
+        <div><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-message" id="countdownMessage">Counting down to a day as lovely as you are.</p>
+      <p class="small-note"><code></code>.</p>
+    </section>
+  </main>
+
+  <footer>Made with care, a little stardust, and lots of 💜</footer>
+
+<div class="music-player">
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./assets/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" onclick="toggleMusic()">
+        🎵 Play Our Song
+    </button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html><footer>Made with care, a little stardust, and lots of 💜</footer>
+
+</body>
+</html>
